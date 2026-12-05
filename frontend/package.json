@@ -5,6 +5,7 @@
   "dependencies": {
     "@expo/ui": "~56.0.17",
     "expo": "~56.0.11",
+    "expo-build-properties": "~56.0.27",
     "expo-constants": "~56.0.18",
     "expo-device": "~56.0.4",
     "expo-font": "~56.0.6",
@@ -35,8 +36,8 @@
   "scripts": {
     "start": "expo start",
     "reset-project": "node ./scripts/reset-project.js",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "web": "expo start --web",
     "lint": "expo lint"
   },
